@@ -1,4 +1,4 @@
-# Don't Step Into My Zone": Ground-view Adversarial Patches for Privacy-aware Management in COTS Robot Vacuum Cleaner
+# Trespassing: Ground-view Adversarial Patches for Privacy-aware Management in COTS Robot Vacuum Cleaner
 
 ---
 
