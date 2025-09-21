@@ -1,4 +1,3 @@
-# Trespassing: Ground-view Adversarial Patches for Privacy-aware Management in COTS Robot Vacuum Cleaner
 
 ---
 
